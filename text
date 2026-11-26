@@ -1,0 +1,34 @@
+#542B1C
+#F8E8D8
+#C47B4A
+#A9512B
+#E8C5A1
+#F2D6BE
+#1c0400
+#280900
+
+{isOpen ?? (
+    <div>
+        Welcome!
+    </div>
+)} // if isOpen is null or undefined, use the fallback value i.e true true, false false
+
+{isOpen && (
+    <div>
+        Welcome!
+    </div>
+)} // If isOpen is true, render the content else don't
+
+{isOpen ? (
+    <div>Menu is open</div>
+) : (
+    <div>Menu is closed</div>
+)} // If isOpen is true, render one thing; otherwise, render something else.
+
+Master these three:
+1. && — conditional rendering.
+2. ? : — conditional rendering with alternatives.
+3. ?? — handling null or undefined values.
+One important interview question: What's the difference between || and ???
+- || considers false, 0, "", null and undefined as falsy.
+- ?? only considers null and undefined as missing values.
