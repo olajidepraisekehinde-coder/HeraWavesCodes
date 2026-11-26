@@ -1,22 +1,22 @@
 import { useState, useEffect } from "react";
 import { CgArrowDown, CgArrowTopRight } from "react-icons/cg";
-import hero from "../assets/ken.jpeg";
+// import hero from "../assets/ken.jpeg";
 import hero2 from "../assets/img1.jpg";
 import Social from "./social";
 import { Link } from "react-router-dom";
 
 export default function Hero() {
-    const images = [hero, hero2];
+    // const images = [hero, hero2];
 
-    const [currentImage, setCurrentImage] = useState(0);
+    // const [currentImage, setCurrentImage] = useState(0);
 
-    useEffect(() => {
-        const interval = setInterval(() => {
-            setCurrentImage((prev) => (prev + 1) % images.length);
-        }, 4000);
+    // useEffect(() => {
+    //     const interval = setInterval(() => {
+    //         setCurrentImage((prev) => (prev + 1) % images.length);
+    //     }, 4000);
 
-        return () => clearInterval(interval);
-    }, []);
+    //     return () => clearInterval(interval);
+    // }, []);
 
     return (
         <section className="relative overflow-hidden px-4 pt-10 md:pt-20 lg:px-12 lg:pt-32 pb-20">
@@ -81,34 +81,13 @@ export default function Hero() {
                     <div className="font-bold absolute -top-8 -right-8 w-36 h-36 rounded-full border border-[#A87954]/50"></div>
                     <div className="relative h-[480px] sm:h-[560px] lg:h-[620px] overflow-hidden rounded-tl-[180px] rounded-br-[120px] border-[6px] border-[#F5EEE5] shadow-2xl">
 
-                        {images.map((image, index) => (
                             <img
-                                key={index}
-                                src={image}
+                                src={hero2}
                                 alt="Herawavecodes - Full Stack Developer"
-                                className={`absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-1000 ${currentImage === index
-                                        ? "opacity-100"
-                                        : "opacity-0"
-                                    }`}
+                                className={`absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-100`}
                             />
-                        ))}
 
                         <div className="absolute inset-0 bg-gradient-to-t from-[#35170D]/35 via-transparent to-transparent pointer-events-none"></div>
-
-                        {/* Slider indicators */}
-                        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2 z-10">
-                            {images.map((_, index) => (
-                                <button
-                                    key={index}
-                                    onClick={() => setCurrentImage(index)}
-                                    className={`h-2 rounded-full transition-all duration-300 ${currentImage === index
-                                            ? "w-8 bg-white"
-                                            : "w-2 bg-white/50"
-                                        }`}
-                                    aria-label={`Show image ${index + 1}`}
-                                />
-                            ))}
-                        </div>
 
                     </div>
                 </div>
