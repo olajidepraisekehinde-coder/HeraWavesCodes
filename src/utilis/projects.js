@@ -64,7 +64,7 @@ const projects = [
         theme: "bg-[#493126]",
         initials: "L.",
         github: "https://github.com/olajidepraisekehinde-coder/Zelora-wedding",
-        live: "zelora-wedding.vercel.app",
+        live: "https://zelora-wedding.vercel.app",
     },
     {
         number: "05",
