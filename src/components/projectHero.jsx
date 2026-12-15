@@ -3,20 +3,17 @@ import React from 'react'
 import projects from '../utilis/projects'
 import logo from "../assets/logo2.png"
 import { Link } from 'react-router-dom'
+import { CgArrowDown, CgArrowRight, CgArrowTopRight, CgArrowUp } from 'react-icons/cg'
 export default function ProjectHero() {
 	return (
 		<section>
-
 			<div
 				id="projects"
 				className="relative overflow-hidden px-6 lg:px-16 py-28 bg-[white]/80" >
 				<div className="max-w-7xl mx-auto">
-
 					<div className="space-y-32 ">
-
 						{projects.slice(0, 3).map((project, index) => {
 							const reverse = index % 2 !== 0
-
 							return (
 								<article
 									key={project.number || project.name}
@@ -58,7 +55,6 @@ export default function ProjectHero() {
 											</div>
 
 											<div className="flex items-center gap-7 mt-9">
-
 												{project.github && (
 													<a
 														href={project.github}
@@ -75,10 +71,13 @@ export default function ProjectHero() {
 														target="_blank"
 														rel="noopener noreferrer"
 														className="text-xs uppercase tracking-widest border-b border-[#A87954] pb-2 text-[#1c0400] hover:text-[#C47B4A] transition" >
-														Live Website ↗
+														Live Website
+
+														<span className="group-hover:translate-x-1 transition-transform">
+															<CgArrowTopRight />
+														</span>
 													</a>
 												)}
-
 											</div>
 										</div>
 
@@ -94,7 +93,7 @@ export default function ProjectHero() {
 													src={project.image}
 													alt={`${project.name} project preview`}
 													loading="lazy"
-													className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"/>
+													className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
 
 												<div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-[#35170D]/30 to-transparent pointer-events-none"></div>
 											</div>

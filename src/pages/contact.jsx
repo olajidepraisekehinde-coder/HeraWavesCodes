@@ -32,7 +32,7 @@ const Contact = () => {
     return (
         <main id="contact" className="bg-[#F5EEE5] min-h-screen">
             <section className="px-6 lg:px-16 py-24 lg:py-32">
-                <h1 className='text-center font-extrabold text-5xl mb-12 py-16 uppercase font-serif'>Contact On Us</h1>
+                <h1 className='text-center font-extrabold text-5xl mb-12 py-16 uppercase font-serif'>Contact Us On</h1>
                 <div className="max-w-7xl mx-auto">
 
                     <div className="flex items-center justify-between mb-14">

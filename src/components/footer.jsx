@@ -128,9 +128,7 @@ export default function Footer() {
                             Open to opportunities, collaborations
                             and meaningful projects.
                         </p>
-
                     </div>
-
                 </div>
 
                 <div className="border-t border-[#D8BFA0]/20 py-8 flex flex-col md:flex-row justify-between items-center gap-6">

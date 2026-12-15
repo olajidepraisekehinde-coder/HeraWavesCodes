@@ -76,8 +76,6 @@ export default function About() {
                 </div>
             </section>
 
-
-
             <section className="relative overflow-hidden bg-[#EED8C3] px-6 py-24 md:py-32 lg:px-16">
 
                 <div className="mx-auto max-w-7xl">
@@ -96,7 +94,7 @@ export default function About() {
                     </div>
 
                     <div className="py-16 ">
-                        <div className=" ">
+                        <div className="">
                             {aboutData.story.map((paragraph, index) => (
                                 <p
                                     key={index}
@@ -188,14 +186,13 @@ export default function About() {
 
                     </div>
 
-
                     <div className="grid md:grid-cols-2 gap-x-20">
 
                         {aboutData.principles.map((principle, index) => (
 
                             <div
                                 key={index}
-                                className="py-9 gap-8 group" >
+                                className="text-center py-9 gap-8 group" >
 
                                 <div className='flex flex-col justify-center items-center m-auto'>
                                     <span className="text-center font-serif italic text-3xl text-[#C47B4A] w-12 h-12 bg-[#1c0400] rounded-full">
@@ -203,7 +200,7 @@ export default function About() {
                                     </span>
 
                                     <div className='flex'>
-                                        <h3 className="font-serif text-xl md:text-2xl text-[#280900] group-hover:text-[#A9512B] transition">
+                                        <h3 className="max-w-xs font-serif text-xl md:text-2xl text-[#280900] group-hover:text-[#A9512B] transition">
                                             {principle}
                                         </h3>
                                     </div>

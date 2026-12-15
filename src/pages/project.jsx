@@ -25,9 +25,7 @@ export default function Project() {
                                 life through code.
                             </p>
                         </div>
-
                     </div>
-
 
                     <div className="lg:px-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
 
@@ -109,7 +107,6 @@ export default function Project() {
 
                                             ))}
                                         </div>
-
                                     )}
 
                                     <div className="flex items-center gap-6 border-t border-[#A9512B] mt-7 pt-5">
@@ -120,8 +117,7 @@ export default function Project() {
                                                 href={items.live}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="flex items-center gap-2 text-xs uppercase tracking-wider text-[#c2b2ac] hover:text-[#A87954] transition-colors"
-                                            >
+                                                className="flex items-center gap-2 text-xs uppercase tracking-wider text-[#c2b2ac] hover:text-[#A87954] transition-colors" >
                                                 <FiExternalLink size={15} />
                                                 Live preview
                                             </a>
@@ -134,33 +130,18 @@ export default function Project() {
                                                 href={items.github}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="flex items-center gap-2 text-xs uppercase tracking-wider text-[#c2b2ac] hover:text-[#A87954] transition-colors"
-                                            >
+                                                className="flex items-center gap-2 text-xs uppercase tracking-wider text-[#c2b2ac] hover:text-[#A87954] transition-colors" >
                                                 <FiGithub size={15} />
                                                 Source code
                                             </a>
-
                                         )}
-
                                     </div>
-
                                 </div>
-
                             </article>
-
                         ))}
-
                     </div>
-
                 </div>
-
             </section>
-
-
-            
-
-           
-
         </main>
     )
 }

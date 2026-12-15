@@ -51,7 +51,7 @@ export default function Hero() {
                         From intuitive interfaces to powerful backend systems, I build with purpose.
                     </p>
 
-                    <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                    <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-2">
                         <Link
                             to="/projects"
                             className="w-full lg:w-fit group flex items-center justify-center gap-3 bg-[#35170D] text-[#F5EEE5] px-7 py-4 rounded-full hover:bg-[#A9512B] transition-all duration-300 shadow-lg shadow-[#35170D]/15" >
@@ -86,16 +86,12 @@ export default function Hero() {
                                 alt="Herawavecodes - Full Stack Developer"
                                 className={`absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-100`}
                             />
-
                         <div className="absolute inset-0 bg-gradient-to-t from-[#35170D]/35 via-transparent to-transparent pointer-events-none"></div>
-
                     </div>
                 </div>
-
             </div>
 
             <div className="max-w-7xl mx-auto mt-28 pt-8 border-t border-[#35170D]/30 flex flex-wrap md:justify-between justify-center gap-5">
-
                 <p className="text-center text-xs uppercase tracking-[0.25em] text-[#542B1C]">
                     Thoughtful design. Powerful engineering.
                 </p>
@@ -103,9 +99,7 @@ export default function Hero() {
                 <p className="text-xs uppercase tracking-[0.25em] text-[#542B1C]">
                     Frontend · Backend · Innovation
                 </p>
-
             </div>
-
         </section>
     )
 }

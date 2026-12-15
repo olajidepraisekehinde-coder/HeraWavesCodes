@@ -20,16 +20,16 @@ const projects = [
     },
     {
         number: "02",
-        name: "ForgeFit",
-        category: "Fitness / Web Application",
-        description: "A fitness-focused digital experience combining modern interface design with an engaging user experience.",
-        stack: ["React", "JavaScript", "TailwindCSS"],
-        image: forgefit,
-        theme: "bg-[#6B4532]",
-        initials: "F.",
-        github: "https://github.com/olajidepraisekehinde-coder/ForgeFit",
-        live: "https://forgefitgym-fit.netlify.app",
+        name: "TaskFlow API",
+        category: "Backend / REST API",
+        description: "A task management REST API developed with Node.js, Express, Sequelize and MySQL, featuring user authentication and task management functionality.",
+        stack: ["Node.js", "Express", "MySQL", "Sequelize"],
+        image: coding,
+        theme: "bg-[#35170D]",
+        initials: "T.",
+        github: "https://github.com/olajidepraisekehinde-coder/Taskflow_api",
     },
+   
     {
         number: "03",
         name: "EDUSIGHT",
@@ -78,16 +78,17 @@ const projects = [
         github: "https://github.com/olajidepraisekehinde-coder/Client-Portfolio",
         live: "https://lynxan-portfolio.netlify.app",
     },
-    {
+     {
         number: "06",
-        name: "TaskFlow API",
-        category: "Backend / REST API",
-        description: "A task management REST API developed with Node.js, Express, Sequelize and MySQL, featuring user authentication and task management functionality.",
-        stack: ["Node.js", "Express", "MySQL", "Sequelize"],
-        image: coding,
-        theme: "bg-[#35170D]",
-        initials: "T.",
-        github: "https://github.com/olajidepraisekehinde-coder/Taskflow_api",
+        name: "ForgeFit",
+        category: "Fitness / Web Application",
+        description: "A fitness-focused digital experience combining modern interface design with an engaging user experience.",
+        stack: ["React", "JavaScript", "TailwindCSS"],
+        image: forgefit,
+        theme: "bg-[#6B4532]",
+        initials: "F.",
+        github: "https://github.com/olajidepraisekehinde-coder/ForgeFit",
+        live: "https://forgefitgym-fit.netlify.app",
     }
 ]
 export default projects
