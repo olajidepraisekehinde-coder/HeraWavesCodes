@@ -1,7 +1,7 @@
 
 import React from 'react'
 import projects from '../utilis/projects'
-import logo from "../assets/logo2.png"
+import logo from "../assets/logo2.webp"
 import { Link } from 'react-router-dom'
 import { CgArrowDown, CgArrowRight, CgArrowTopRight, CgArrowUp } from 'react-icons/cg'
 export default function ProjectHero() {
@@ -116,6 +116,7 @@ export default function ProjectHero() {
 								<img
 									src={logo}
 									alt="logo"
+									loading='lazy'
 									className='w-80 object-cover rounded-full'
 								/>
 

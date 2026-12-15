@@ -1,6 +1,7 @@
 import { GiHamburgerMenu } from "react-icons/gi";
 import { Link } from "react-router-dom";
 import { HashLink } from "react-router-hash-link";
+import logo from "../assets/logo2.webp"
 
 export default function Navbar({ setIsOpen }) {
     return (
@@ -15,8 +16,16 @@ export default function Navbar({ setIsOpen }) {
                         <GiHamburgerMenu
                         />
                     </button>
-
-                    <Link to="/" className="font-serif md:italic text-3xl lg:text-5xl font-bold text-shadow-2xs">HeraWaveCodes</Link>
+                    <div className="flex gap-10 items-center">
+                        <img
+                            src={logo}
+                            alt="Herawavecodes"
+                            // fetchPriority="high"
+                            loading="eager"
+                            className="md:block hidden w-15 h-15 object-cover opacity-100 rounded-full"
+                        />
+                        <Link to="/" className="font-serif md:italic text-3xl lg:text-5xl font-bold text-shadow-2xs">HeraWaveCodes</Link>
+                    </div>
                 </div>
 
                 <div className="hidden md:block">

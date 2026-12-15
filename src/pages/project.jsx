@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import projects from '../utilis/projects.js'
-import logo from '../assets/logo2.png'
+import logo from '../assets/logo2.webp'
 import {
     FiArrowUpRight,
     FiExternalLink,

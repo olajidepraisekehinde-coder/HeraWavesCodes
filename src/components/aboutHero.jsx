@@ -23,6 +23,7 @@ export default function AboutHero() {
                         <img
                             src={image}
                             alt="Herawavecodes developer portrait"
+                            loading="eager"
                             className="relative z-10 w-full h-[620px] object-cover object-top rounded-tl-[100px] rounded-br-[80px]"
                         />
                         <div className="absolute inset-0 bg-[#35170D] translate-x-4 translate-y-4 rounded-tl-[100px] rounded-br-[80px]"></div>
@@ -58,7 +59,7 @@ export default function AboutHero() {
                         <Link
                             to="/about"
                             className="inline-flex items-center gap-3 bg-[#35170D] text-[#F5EEE5] px-7 py-4 rounded-full hover:bg-[#A9512B] transition duration-300">
-                            Know more about me <span><CgArrowRight/></span>
+                            Know more about me <span><CgArrowRight /></span>
                         </Link>
 
                     </div>
@@ -74,7 +75,7 @@ export default function AboutHero() {
                             Technologies I Work With
                         </h2>
 
-                       <Techskill/>
+                        <Techskill />
                     </aside>
 
                 </div>
