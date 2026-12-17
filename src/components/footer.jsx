@@ -68,12 +68,12 @@ export default function Footer() {
 
                     </div>
 
-                    <div>
+                    <div className='flex flex-col'>
                         <p className="uppercase tracking-[0.3em] text-[10px] text-[#D8BFA0] mb-7 font-extrabold">
                             Explore
                         </p>
 
-                        <div className="space-y-5 text-sm text-[#B7A99B]">
+                        <div className="space-y-5 text-sm text-[#B7A99B] flex flex-col">
 
                             <Link to="/"
                                 className="hover:text-[#F5EEE5] transition">
