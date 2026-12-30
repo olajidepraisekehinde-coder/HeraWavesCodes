@@ -5,6 +5,8 @@ import edusight from "../assets/edusight.jpeg"
 import hera from "../assets/hera.jpeg"
 import lyx from "../assets/lyx.jpeg"
 import coding from "../assets/coding.jpg"
+import NEIP from "../assets/neip.png"
+
 const projects = [
     {
         number: "01",
@@ -29,7 +31,7 @@ const projects = [
         initials: "T.",
         github: "https://github.com/olajidepraisekehinde-coder/Taskflow_api",
     },
-   
+
     {
         number: "03",
         name: "EDUSIGHT",
@@ -78,7 +80,7 @@ const projects = [
         github: "https://github.com/olajidepraisekehinde-coder/Client-Portfolio",
         live: "https://lynxan-portfolio.netlify.app",
     },
-     {
+    {
         number: "06",
         name: "ForgeFit",
         category: "Fitness / Web Application",
@@ -89,6 +91,18 @@ const projects = [
         initials: "F.",
         github: "https://github.com/olajidepraisekehinde-coder/ForgeFit",
         live: "https://forgefitgym-fit.netlify.app",
+    },
+    {
+        number: "07",
+        name: "Nigeria Energy Intelligence Platform",
+        category: "Electricity",
+        description: "Full-stack Nigeria Energy Intelligence platform featuring interactive maps, energy analytics, project records and dataset management.",
+        stack: ["React", "JavaScript", "TailwindCSS", "postgreSQL", "MySQL", "Nodejs", "Expressjs","REST API","Leaflet", "PostGis"],
+        image: NEIP,
+        theme: "bg-[#6B4532]",
+        initials: "N.",
+        github: "https://github.com/olajidepraisekehinde-coder/neip-energy-intelligence-platform.git",
+        live: "https://neip-energy.netlify.app",
     }
 ]
 export default projects

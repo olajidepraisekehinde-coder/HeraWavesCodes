@@ -13,12 +13,12 @@ const skills = {
     {
       title: "Database",
       description: "Designing and managing relational data structures with an emphasis on integrity and performance.",
-      skills: ["MySQL", "Sequelize ORM"],
+      skills: ["MySQL", "postgresql", "Sequelize ORM"],
     },
     {
       title: "Tools",
       description: "Leveraging industry-standard developer tools to streamline workflow, collaboration, and delivery.",
-      skills: ["Git", "GitHub", "Postman", "VS Code"],
+      skills: ["Git", "GitHub", "Postman", "Leaflet", "VS Code"],
     },
   ],
 };
@@ -32,6 +32,7 @@ export const skillIconMap = {
   "Bootstrap": "FaBootstrap",
   "Node.js": "FaNodeJs",
   "Express.js": "SiExpress",
+  "postgresql": "SiPostgresql",
   "REST APIs": "TbApi",
   "Authentication & Authorization": "MdSecurity",
   "JWT": "SiJsonwebtokens",
@@ -42,6 +43,7 @@ export const skillIconMap = {
   "GitHub": "FaGithub",
   "Postman": "SiPostman",
   "VS Code": "VscVscode",
+  "Leaflet": "SiLeaflet",
 };
 
 export default skills;

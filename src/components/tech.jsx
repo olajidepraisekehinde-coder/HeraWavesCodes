@@ -1,7 +1,7 @@
 import React from 'react'
 
 import { FaNodeJs, FaReact, FaHtml5, FaCss3Alt } from 'react-icons/fa6'
-import { SiExpress, SiJavascript, SiMysql, SiTailwindcss, SiBootstrap, SiSequelize } from 'react-icons/si'
+import { SiExpress, SiJavascript, SiMysql, SiTailwindcss, SiBootstrap, SiSequelize, SiPostgresql, SiLeaflet } from 'react-icons/si'
 import { BiLogoGithub } from 'react-icons/bi'
 
 export default function Techskill() {
@@ -17,6 +17,8 @@ export default function Techskill() {
         { name: "Tailwind", icon: <SiTailwindcss />, color: "text-[#38BDF8]" },
         { name: "Bootstrap", icon: <SiBootstrap />, color: "text-[#7952B3]" },
         { name: "MySQL", icon: <SiMysql />, color: "text-[#4479A1]" },
+        { name: "Postgresql", icon: <SiPostgresql />, color: "text-[#4479A1]" },
+        { name: "Leaflet", icon: <SiLeaflet />, color: "text-[#4479A1]" },
         { name: "Sequelize", icon: <SiSequelize />, color: "text-[#52B0E7]" },
         { name: "GitHub", icon: <BiLogoGithub />, color: "text-[#493126]" },
     ]

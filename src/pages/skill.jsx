@@ -1,5 +1,5 @@
 import { FaReact, FaNodeJs, FaHtml5, FaCss3Alt, FaGitAlt } from 'react-icons/fa6'
-import { SiJavascript, SiTailwindcss, SiBootstrap, SiMysql, SiSequelize, SiExpress, SiPostman } from 'react-icons/si'
+import { SiJavascript, SiTailwindcss, SiBootstrap, SiMysql, SiSequelize, SiExpress, SiPostman, SiPostgresql, SiLeaflet } from 'react-icons/si'
 import { VscVscode } from 'react-icons/vsc'
 import { BiLogoGithub } from 'react-icons/bi'
 import skillData from '../utilis/skills.js'
@@ -14,16 +14,18 @@ const iconMap = {
     'Node.js': <FaNodeJs />,
     'Express.js': <SiExpress />,
     MySQL: <SiMysql />,
+    postgresql: <SiPostgresql />,
     'Sequelize ORM': <SiSequelize />,
     Git: <FaGitAlt />,
     GitHub: <BiLogoGithub />,
     Postman: <SiPostman />,
+    Leaflet: <SiLeaflet />,
     'VS Code': <VscVscode />,
 }
 
-function padNum(n) {
-    return String(n + 1).padStart(2, '0')
-}
+// function padNum(n) {
+//     return String(n + 1).padStart(2, '0')
+// }
 
 export default function Skill() {
     return (
@@ -60,7 +62,7 @@ export default function Skill() {
                                             {category.description}
                                         </p>
                                     </div>
-                                    
+
                                 </div>
 
                                 <div className="lg:w-2/3 grid grid-cols-2 gap-3 justify-items-center  pt-2">
@@ -68,7 +70,7 @@ export default function Skill() {
                                         <span
                                             key={skill}
                                             className="shadow-2xl rounded-4xl text-[#35170D] inline-flex bg-[#EAE2D9] items-center gap-2 px-6 py-3 border border-[#D8BFA0] text-sm font-medium transition-all duration-300 cursor-default hover:bg-[#35170D] hover:text-[#F5EEE5]">
-                                                
+
                                             {iconMap[skill] && (
                                                 <span className="text-2xl font-bold" aria-hidden="true">
                                                     {iconMap[skill]}
